@@ -16,7 +16,7 @@ sum of price_for_two = 800700
 ## Why each cleaning rule is reasonable
 1. Duplicates: Duplicate listings can cause incorrect entries and duplicate orders that can produce incorrect numbers.
 2. Counting defects first: Identifying defects and having a count of the errors before data cleaning so that they can be corrected and help us with better analysis of the data
-3. Standardising text: Standardisation of texts removes duplicacy and ensures words with the same meaning or identity produce the exact results.
+3. Standardising text: Standardisation of texts removes duplicacy and ensures words with the same meaning or identity produce the exact results.This is to make sure that 'Delhi' and 'DELHI' belongs to the same category.
 4. Replacing impossible values with the median: Median is chosen as the method here as it is less affected by extremely high or low values compared to mean.
 5. Filling blank ratings with the mean: Mean method helps to provide a reasonable and acceptable value for the restaurants with missing rating values and consequently keep useful information about the businesses for data analytics.
 6. Keeping only Tier-1 cities: Because the project analysis focuses primarily on the business performances and orders of restaurants of these cities only.
