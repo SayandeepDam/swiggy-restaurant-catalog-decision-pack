@@ -1,4 +1,15 @@
 # Swiggy Restaurant Catalog Decision Pack
+This project cleans and analyses one month of synthetic restaurant data, provides statistical procedures to verify manager claims and recommends which three cuisines Swiggy should give more catalogue investment.
+
+## Repository structure
+- `README.md`: project overview, run order, cleaning rules and AI help note
+- `generate_data.py`: creates the synthetic dataset (provided in the project brief)
+- `helpers.py`: shared functions (provided in the project brief)
+- `code/`: Python scripts for Parts A, B and C
+- `outputs/`: results and tables created by the scripts
+- `docs/`: KPI tree, data dictionary, findings, chart specification and memo
+- `agent/`: assistant specification, facts file, chatbot runs and verification log
+- `requirements.txt`: library versions used
 
 ## Run order (from the repository root)
 ```
