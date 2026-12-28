@@ -38,4 +38,4 @@ sum of price_for_two = 800700
 The medians and the mean rating were computed before they were used to replace any values.
 
 ## AI help
-Claude (AI assistant) wrote code/part_a.py, part_b.py and part_c.py. For the written files, it gave templates with some facts and tables filled in, explained concepts, pointed out errors and suggested wording which I used. ChatGPT was used for the two assistant runs in agent/.
+Claude (AI assistant) wrote code/part_a.py, part_b.py and part_c.py. For the written files, it gave templates with some facts and tables filled in, explained concepts, pointed out errors and suggested wording which I used. Claude also wrote the repository structure list.ChatGPT was used for the two assistant runs in agent/.
