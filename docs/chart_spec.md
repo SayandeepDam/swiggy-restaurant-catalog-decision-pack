@@ -26,7 +26,7 @@ Colour: Blue for the top three picks and grey for the other nine. The palette sh
 Question: which price tier generates the highest mean orders across restaurants.
 Type and why: A vertical bar chart comparing price tier vs mean monthly orders.
 Axes and units: Price tier on the x-axis and mean monthly orders per restaurant on the y-axis.
-Zero baseline and why: Yes to show differences in average orders accross different price tiers, so bar lengths are true to the values and differences aren't exaggerated.
+Zero baseline and why: Yes to show differences in average orders across different price tiers, so bar lengths are true to the values and differences aren't exaggerated.
 Colour: Use a green colour gradient chart with darker saturation representing higher mean order rates and lighter saturation indicates lower mean order rates. The palette must be colour-blind friendly with no rainbow.
 
 | Price tier | Mean orders |

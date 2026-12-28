@@ -19,7 +19,7 @@ H0: Pizza restaurants have mean monthly orders greater than or equal to the Mugh
 H1: Pizza restaurants have mean monthly orders lower than the Mughlai restaurants
 Alpha = 0.05, one-tailed p-value = 0.4979
 Decision: Since p-value is higher than 0.05, we Fail to Reject H0 indicating that there is not much evidence that Pizza's mean orders are lower than Mughlai's.
-Why this is not proof of anything: Failing to reject H0 does not prove that Pizza restaurants have higher monthly orders to the Mughlai restaurants nor they are equal. This implies that there is not much statistical evidence to conclude that Pizza restaurants' mean orders are lower than the Mughlai restaurants. 
+Why this is not proof of anything: Failing to reject H0 does not prove that Pizza restaurants have higher or equal monthly orders to the Mughlai restaurants nor they are equal. This implies that there is not much statistical evidence to conclude that Pizza restaurants' mean orders are lower than the Mughlai restaurants. 
 A Type II error here would mean: Swiggy fails to identify the difference in order rates between Pizza and Mughlai restaurants and wrongly believes that Pizza restaurants' orders are not lower in this case where in reality Pizza performs lower than Mughlai. 
 
 ## (e) Lurking variable

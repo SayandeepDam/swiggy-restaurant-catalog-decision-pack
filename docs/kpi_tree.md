@@ -13,7 +13,7 @@ tier1_rows × mean_monthly_orders = 1257 × 382.0644 = 480254.9508
 |---|---|---|---|
 | Listed restaurants (tier1_rows) | 1257 | Increasing the number of listed restaurants increases the monthly orders as customers order more food from more number of restaurants  | Onboarding team |
 | Average orders per restaurant (mean_monthly_orders) | 382.0644 | Increasing average orders per restaurant increases the monthly orders for each restaurant and indicates increased customer engagement for the restaurants | Marketing team |
-| Mid-tier restaurants (tier_Mid) | 582 | More mid-tier food ranges will attract more customers looking for affordable cuisines hence improving sales | Category Manager |
+| Mid-tier restaurants (tier_Mid) | 582 | More mid-tier food ranges will attract more customers looking for affordable cuisines hence improving orders | Category Manager |
 
 ## Guardrails
 | Metric and formula | Value | Pushing the North Star can harm target | Owner |

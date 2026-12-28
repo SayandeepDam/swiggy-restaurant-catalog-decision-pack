@@ -6,6 +6,7 @@ python generate_data.py
 python code/part_a.py
 python code/part_b.py
 python code/part_c.py
+```
 
 ## Data fingerprint
 ```
@@ -21,7 +22,7 @@ sum of price_for_two = 800700
 4. Replacing impossible values with the median: Median is chosen as the method here as it is less affected by extremely high or low values compared to mean.
 5. Filling blank ratings with the mean: Mean method helps to provide a reasonable and acceptable value for the restaurants with missing rating values and consequently keep useful information about the businesses for data analytics.
 6. Keeping only Tier-1 cities: Because the project analysis focuses primarily on the business performances and orders of restaurants of these cities only.
-7. Adding price tiers: To categorise restaurants based on their pricing to compare how their orders perform as per customer affordabilty.
+7. Adding price tiers: To categorise restaurants based on their pricing to compare how their orders perform as per customer affordability.
 
 The medians and the mean rating were computed before they were used to replace any values.
 

@@ -22,4 +22,4 @@ This gap signifies that Mughlai is ahead of Desserts by just 0.0263 which is rel
 ## (d) Caveat and limitation
 Caveat- A higher score doesn't prove that adding more restaurants will automatically increase Biryani orders in every additional restaurant. This is because customers can simply shift their orders from one restaurant to another instead of placing extra orders.
 
-Limitation- The order data just shows a past record of only one month. This may not accurately represent customer order patterns throughout a year. Various factors such as the time of the year, the season, the weather or any festival or occassion can significantly influence the order quantity over a year.
+Limitation- The order data just shows a past record of only one month. This may not accurately represent customer order patterns throughout a year. Various factors such as the time of the year, the season, the weather or any festival or occasion can significantly influence the order quantity over a year.
